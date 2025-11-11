@@ -1,0 +1,10 @@
+.container {
+  display: flex;
+  height: 100vh;
+
+  .main-content {
+    flex-grow: 1;
+    background-color: #f7f7f7;
+    overflow-y: auto;
+  }
+}
